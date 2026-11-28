@@ -46,6 +46,10 @@ ssh -i ~/.ssh/netology_ed25519 ubuntu@89.169.148.209
 
 В условии указана зона `ru-central1-b`, но API вернул `Zone ru-central1-b is not available`. Поэтому ВМ создана в `ru-central1-d` на платформе `standard-v3`: в этой зоне `standard-v1` недоступна. Для второй ВМ добавлена подсеть `10.0.2.0/24`.
 
+Подтверждение недоступности зоны в консоли Yandex Cloud:
+
+![Зона ru-central1-b недоступна](img/no-acess.png)
+
 ## Задание 4
 
 В `outputs.tf` объявлен один output `vms` с именем, внешним IP и FQDN каждой ВМ.
